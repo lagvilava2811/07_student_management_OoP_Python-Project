@@ -1,10 +1,7 @@
-"""Domain classes for the console student management system."""
-
 from abc import ABC, abstractmethod
 
 
 class Person(ABC):
-    """Base class for people displayed by the system."""
 
     def __init__(self, name):
         self.name = name
@@ -26,11 +23,10 @@ class Person(ABC):
 
     @abstractmethod
     def display_info(self):
-        """Return a human-readable description."""
+        
 
 
 class Student(Person):
-    """Represents one validated student with encapsulated attributes."""
 
     VALID_GRADES = {"A", "B", "C", "D", "E", "F"}
 
@@ -89,7 +85,6 @@ class Student(Person):
 
 
 class StudentManager:
-    """Manages a private list of Student objects."""
 
     def __init__(self, students=None):
         self.__students = []

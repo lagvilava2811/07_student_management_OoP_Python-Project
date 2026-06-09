@@ -1,5 +1,3 @@
-"""JSON storage helpers for students."""
-
 import json
 from pathlib import Path
 
